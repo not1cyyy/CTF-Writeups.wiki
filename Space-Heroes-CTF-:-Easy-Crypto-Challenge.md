@@ -21,7 +21,7 @@ So in this challenge we're given a file named file.txt containing this :
 
 We're asked to find the message which seems to be some coordinates on an elliptic curve ! 
 
-# Solution : 
+# Solution 
 This challenge is pretty much straight forward elliptic curve cryptography, using our great friend sagemath we define what we are given above as shown below : 
 
 `a = 3820149076078175358`
