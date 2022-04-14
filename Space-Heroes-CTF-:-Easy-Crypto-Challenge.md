@@ -36,8 +36,7 @@ This challenge is pretty much straight forward elliptic curve cryptography, usin
 
 `PubKey = E(9140537108692473465, 10130615023776320406)`
 
-As we know the decypted message in the elliptic curve cryptography is just **M = Cb-(d*Ca)** where d is the discrete_log of our public key and Cb,Ca being two points in our elliptic curve 
-we go ahead and define these : 
+As we know the decypted message in the elliptic curve cryptography is just **M = Cb-(d*Ca)** where d is the discrete_log of our public key and Cb,Ca being two points in our elliptic curve, we go ahead and define these : 
 
 `Ca = E(7657281011886994152, 10408646581210897023)`
 
