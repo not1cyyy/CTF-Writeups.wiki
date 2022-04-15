@@ -17,7 +17,7 @@ Great ! Since the other integer isn't prime and is directly after the prime numb
 
 Now we need to write a simple python script that will get us p ! 
 
-We know that **e*dp = 1 mod (p-1)** so doing the math we have to bruteforce p knowing that p = (e*dp-1)/k + 1 for 3<k<e 
+We know that **e*dp = 1 mod (p-1)** so doing the math we have to bruteforce p knowing that **p = (e*dp-1)/k + 1** for **3<k<e** 
 
 Assuming that e = 65537 we write this python script : 
 ```
