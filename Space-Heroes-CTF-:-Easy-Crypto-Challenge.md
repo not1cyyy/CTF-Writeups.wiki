@@ -15,25 +15,25 @@ ecc.txt
 - opening the file ecc.txt we can quickly see coordinates which indicates that it's an Elliptic Curve Cryptography challenge and that's exactly what the file's name stands for !  
 ## Execution
 Now this challenge is pretty much a straight forward elliptic curve cryptography, using our great friend sagemath we define what we are given above as shown below : 
+```
+a = 3820149076078175358
 
-`a = 3820149076078175358`
+b = 1296618846080155687
 
-`b = 1296618846080155687`
+p = 11648516937377897327
 
-`p = 11648516937377897327`
+E = EllipticCurve(GF(p), [a,b])
 
-`E = EllipticCurve(GF(p), [a,b])`
+G = E(4612592634107804164, 6359529245154327104)
 
-`G = E(4612592634107804164, 6359529245154327104)`
-
-`PubKey = E(9140537108692473465, 10130615023776320406)`
-
+PubKey = E(9140537108692473465, 10130615023776320406)
+```
 As we know the decypted message in the elliptic curve cryptography is just **M = Cb-(d*Ca)** where d is the private key and Cb,Ca being two points on our elliptic curve, we go ahead and define these latters first: 
+```
+Ca = E(7657281011886994152, 10408646581210897023)
 
-`Ca = E(7657281011886994152, 10408646581210897023)`
-
-`Cb = E(5414448462522866853, 5822639685215517063)`
-
+Cb = E(5414448462522866853, 5822639685215517063)
+```
 Now for the fun part ! we need to recover the private key via a discrete_log brute force attack so we set that up : 
 
 `d = G.discrete_log(PubKey)`
